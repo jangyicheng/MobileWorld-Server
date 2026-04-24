@@ -27,7 +27,7 @@ class AndroidEnvClient:
         self,
         url: str = "http://localhost:8000",
         device: str = "emulator-5554",
-        step_wait_time: float = 1.0,
+        step_wait_time: float = 5.0,
     ):
         logger.info(
             "Setting up Android environment using new server design - Initial setup may take"
